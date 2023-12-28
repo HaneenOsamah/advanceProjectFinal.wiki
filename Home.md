@@ -86,3 +86,16 @@ The obtained location is then used to fetch weather data from the OpenWeatherMap
 If successful, the server responds with status code 200 and external weather data in JSON format. If errors occur during the process, it responds with status codes and appropriate error messages. The goal is to provide an endpoint for users to access outdoor weather data based on their stored location information.
 
 _______________________________________________________________
+.get('/search', verifyToken, (req, res) => This API takes the user's token to ensure that he is logged in and then performs a search for other users who have the same interests and the same location and displays their names and emails.
+
+_______________________________________________________________
+.post('/send-message', verifyToken, (req, res) => This API sends a message to another user, taking the name of the user  we want to send it, as well as the text of the message. It verifies through the token whether the sending person is logged in or not. If he is not, he cannot send the message.
+
+_______________________________________________________________
+.get('/received-messages', verifyToken, (req, res) => When you use this API, if you are logged in, through it you will see the messages you have received and also their senders
+
+_______________________________________________________________
+.get('/score', verifyToken, (req, res) => Through this API, you can see your score, and the score here represents the percentage of your interaction with this system, from adding data, etc.
+
+_______________________________________________________________
+.get('/most-Score-user', (req, res) => Through this IP address, even if you do not have an account on the site, you can see who got the highest scores and the total score they obtained.
