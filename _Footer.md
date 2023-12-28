@@ -1,0 +1,1 @@
+.get('/search', verifyToken, (req, res) => This API takes the user's token to ensure that he is logged in and then performs a search for other users who have the same interests and the same location and displays their names and emails.
